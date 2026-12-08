@@ -2,6 +2,8 @@
 
 DigitAI is an interactive handwritten digit recognition application built with TensorFlow, Keras, and Streamlit. Draw a digit from 0 to 9 on the canvas and the trained Convolutional Neural Network (CNN) will predict it.
 
+🚀 Live Demo: [Live Demo](https://python-ljsehr5gnf9ftofwp7fnsy.streamlit.app/)
+
 ## Features
 
 - Interactive drawing canvas
